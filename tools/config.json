@@ -1,0 +1,33 @@
+{
+ "n": 3874,
+ "name": "Learning Access Guide",
+ "function": "interactive guide to accessible study good practices with examples and frequently asked questions",
+ "palette": "#c4b5fd",
+ "layout": "split",
+ "port": 38740,
+ "defaults": [
+  12.0,
+  39.0,
+  20.0,
+  10.0
+ ],
+ "result": [
+  468.0,
+  42.0,
+  0.83,
+  7.8
+ ],
+ "inputs": [
+  "Guide topics",
+  "Minutes per topic",
+  "Frequently asked questions",
+  "Worked examples"
+ ],
+ "outputs": [
+  "Reading time (min)",
+  "Topics + FAQs + examples",
+  "Examples per topic",
+  "Reading time (hours)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"46\" fill=\"none\" stroke=\"#c4b5fd\" stroke-width=\"8\"/><path d=\"M60 22 L72 60 L60 98 L48 60Z\" fill=\"#c4b5fd\"/><path d=\"M22 60 H98\" stroke=\"#c4b5fd\" stroke-width=\"4\" opacity=\".6\"/></svg>"
+}
